@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3de20d4a86a008df214096f1",
+  "owner": "bfnhwhp",
+  "repo": "page-aec0665c1b43ef86b39124f7",
+  "title": "宝可梦(Pokemon)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "aec0665c1b43ef86b39124f7",
+      "a": "宝可梦(Pokemon)",
+      "b": "2027官方最新地址导航",
+      "entity": "宝可梦(Pokemon)",
+      "brand": "宝可梦(Pokemon)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d4e2653f083baa03943602bd18d7133538784321b08a1e6aa7bb7cbcf17ed91a",
+      "content": {
+        "primary_entity": "宝可梦(Pokemon)",
+        "keyword1": "宝可梦(Pokemon)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择适配客户端，完成订阅导入与连接。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档导入订阅，即可开始使用。",
+          "AI_CLOSING_TITLE": "开始你的加速体验",
+          "AI_DESCRIPTION": "，专注为游戏与流媒体场景提供稳定的海外网络加速。基础版、旗舰版与团队版分别满足单人、多设备及小型团队需求，旗舰版提供 IPLC 专线游戏加速优化，团队版支持 20 台设备同时在线。按年付可享更优价格，客户端覆盖主流桌面与移动系统，配置流程简洁清晰。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期，找到适合的加速方案。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备；旗舰版 300GB 流量，支持 5 台设备，适合多端用户。",
+          "AI_FEATURE_TEXT_2": "团队版每月 1000GB 流量，支持 20 台设备同时在线，并提供企业定制路由与专属客户经理。",
+          "AI_FEATURE_TEXT_3": "按年付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，订阅周期灵活选择。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "团队场景支持",
+          "AI_FEATURE_TITLE_3": "年付价格优势",
+          "AI_GUIDE_INTRO": "选择服务、核对设备适配、按客户端文档导入订阅，三步完成。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "宝可梦(Pokemon)提供海外网络加速服务，覆盖游戏与流媒体场景。基础版、旗舰版和团队版满足不同设备数量与流量需求，按年付价格更优。支持主流客户端，按文档配置订阅即可连接。",
+          "AI_HERO_SUBTITLE": "稳定加速，多端畅连",
+          "AI_HIGHLIGHT_1": "三档套餐灵活选择",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "年付价格更划算",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合多设备玩家，团队版满足高流量并发需求。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版和团队版中选择合适的套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端适配要求，查看对应节点和订阅配置说明。",
+          "AI_STEP_TEXT_3": "按照所选客户端的文档导入订阅，完成连接后即可开始加速。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "宝可梦加速器套餐导航",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，适合手机与电脑组合使用；旗舰版 5 台，覆盖手机、平板与主机；团队版 20 台，适合多人或小型工作室统一订阅。",
+          "AI_FAQ_ANSWER_2": "旗舰版提供 IPLC 专线节点，针对游戏加速与低延迟场景优化；基础版为普通线路节点池，适合日常浏览与流媒体；团队版可定制企业路由。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB 适合单人轻量使用；旗舰版 300GB 适合多设备与常看流媒体；团队版 1000GB 适合多人共享或高流量需求。",
+          "AI_FAQ_ANSWER_4": "年付比月付更省，基础版年付 150 元、旗舰版 350 元、团队版 850 元，折算下来每月支出低于按月订阅。",
+          "AI_FAQ_ANSWER_5": "注册后按客户端文档导入订阅链接，在所选客户端中启用即可。不同系统配置步骤略有差异，建议对照对应客户端的说明操作。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个订阅可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_2": "旗舰版和基础版的线路有什么区别？",
+          "AI_FAQ_QUESTION_3": "每月流量不够用可以升级套餐吗？",
+          "AI_FAQ_QUESTION_4": "年付和月付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "购买后如何导入订阅开始使用？",
+          "AI_FAQ_TITLE": "订阅常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zchengtech.com",
+    "host": "zchengtech.com"
+  },
+  "file_hashes": {
+    "index.html": "c94a9ca2035d236789605aa49ca441cdd1de21d44507b15b7b0a3023df132590",
+    "sitemap.xml": "175522d13321aa6d8190891267b229190c51082f2f16aa04d8770eb60f4e8740",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6882db678602d1e88c6bfd9b149a9fc64c31f06e1a15273d617ceb7aba223d51",
+    "robots.txt": "32171fea99feb66c4ccc7d5d28fa6718c95b53baa6d321418facc417e3106470",
+    "c4270f2df39af930e78e8a878ac904c0.txt": "8ce4356e2e0a1d855e8e71e71e084efd55faf2a82cf9166d666f30a79b9264cd"
+  },
+  "revision": "7fe9e7223aee68bc1734a38af8ef2b6b1d181e9fd273c66debe9964928016fc5"
+}
